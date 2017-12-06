@@ -5,10 +5,79 @@
 
 React es una biblioteca de JavaScript, por lo que se trabajará con elementos de este lenguaje como son:  funciones  flecha, clases, literales de plantilla, let y const. 
 
+Aquí un pequeño [tutorial resumido de JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 
 ## Primer ejemplo
 
-Para usar React podemos usar el siguiente [link](https://reactjs.org/docs/hello-world.html) 
+Para usar React se usará la información del siguiente [link](https://reactjs.org/docs/hello-world.html)  que contiene el siguiente ejemplo:
+
+```Javascript
+ReactDOM.render(
+  <h1>Hello, world!</h1>,
+  document.getElementById('root')
+);
+```
+
+El resultado de este ejemplo es el mensaje <pre>Hello world</pre>
+
+
+### Primer ejemplo funcional
+
+En el siguiente ejemplo se tienen los siguientes elementos:
+
+* Inclusión de los archivos:
+<pre>https://unpkg.com/react@15.3.2/dist/react.js</pre>
+<pre>https://unpkg.com/react-dom@15.3.2/dist/react-dom.js</pre>
+<pre>https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.24/browser.min.js</pre>
+Que permiten que funcione React en la página, recordar que es una biblioteca de JS.
+
+* Creación de un componente de React notar que se referencia al elemento con identificador *marco*, que es donde se renderiza el componente de React.
+El 
+
+```Javascript
+ReactDOM.render(
+   <Principal/>,
+   document.getElementById('marco')
+);
+```
+Así mismo, el componente a renderizar se llama **Principal** cuya creación es hecha usando herencia sobre la clase React.Component. La llamada es realizada como si fuera una etiqueta HTML <pre><Principal/></pre>
+En el código de la función **render** se regresa el código HTML que se desea generar, en este caso un mensaje. 
+
+
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Primer ejemplo con React</title>
+	<script src="https://unpkg.com/react@15.3.2/dist/react.js"></script>
+	<script src="https://unpkg.com/react-dom@15.3.2/dist/react-dom.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.24/browser.min.js" ></script>
+</head>
+<body>
+	<h2>Ejemplo React</h2>
+	<div id="marco" ></div>
+
+	<script type="text/babel">
+		class Principal extends React.Component{
+			render(){
+				return(
+					<div> 
+						<h2>Hola desde componente de React!</h2>
+					</div>
+					);
+			}
+		}
+		ReactDOM.render(
+			<Principal/>,
+			document.getElementById('marco')
+			);
+	</script>
+</body>
+</html>
+```
+
+
 
 
 
