@@ -20,8 +20,10 @@ ReactDOM.render(
 
 El resultado de este ejemplo es el mensaje <pre>Hello world</pre>
 
+Usar el siguiente [link](https://raw.githubusercontent.com/reactjs/reactjs.org/master/static/html/single-file-example.html) par descargar el código completo (con las bibliotecas necesarias).
 
-### Primer ejemplo funcional
+
+### Segundo ejemplo funcional
 
 En el siguiente ejemplo se tienen los siguientes elementos:
 
@@ -80,7 +82,21 @@ En el código de la función **render** se regresa el código HTML que se desea 
 </html>
 ```
 
+## Instalación
+El contenido está basado en el siguiente [link](https://reactjs.org/docs/installation.html) 
 
+Se requiere tener instalado <pre>npm</pre>, enseguida usar [create-react-app](https://github.com/facebookincubator/create-react-app) para crear un proyecto base sobre el que se trabajará.
+
+
+```shell
+npm install -g create-react-app
+create-react-app my-app
+
+cd my-app
+npm start
+```
+
+Si no tiene **npm**, use la siguiente referencia [https://www.npmjs.com/package/npm](https://www.npmjs.com/package/npm)
 
 
 
