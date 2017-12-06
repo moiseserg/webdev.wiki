@@ -40,7 +40,10 @@ ReactDOM.render(
    document.getElementById('marco')
 );
 ```
-Así mismo, el componente a renderizar se llama **Principal** cuya creación es hecha usando herencia sobre la clase React.Component. La llamada es realizada como si fuera una etiqueta HTML <pre><Principal/></pre>
+Así mismo, el componente a renderizar se llama **Principal** cuya creación es hecha usando herencia sobre la clase React.Component. La llamada es realizada como si fuera una etiqueta HTML 
+
+`<Principal/>`
+
 En el código de la función **render** se regresa el código HTML que se desea generar, en este caso un mensaje. 
 
 
@@ -49,30 +52,30 @@ En el código de la función **render** se regresa el código HTML que se desea 
 <!DOCTYPE html>
 <html>
 <head>
-	<title>Primer ejemplo con React</title>
-	<script src="https://unpkg.com/react@15.3.2/dist/react.js"></script>
-	<script src="https://unpkg.com/react-dom@15.3.2/dist/react-dom.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.24/browser.min.js" ></script>
+  <title>Ejemplo usando React</title>
+  <script src="https://unpkg.com/react@15.3.2/dist/react.js"></script>
+  <script src="https://unpkg.com/react-dom@15.3.2/dist/react-dom.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.24/browser.min.js" ></script>
 </head>
 <body>
-	<h2>Ejemplo React</h2>
-	<div id="marco" ></div>
+  <h2>Ejemplo React</h2>
+  <div id="marco" ></div>
 
-	<script type="text/babel">
-		class Principal extends React.Component{
-			render(){
-				return(
-					<div> 
-						<h2>Hola desde componente de React!</h2>
-					</div>
-					);
-			}
-		}
-		ReactDOM.render(
-			<Principal/>,
-			document.getElementById('marco')
-			);
-	</script>
+  <script type="text/babel">
+    class Principal extends React.Component{
+      render(){
+        return(
+          <div> 
+            <h2>Hola desde componente de React!</h2>
+          </div>
+          );
+      }
+    }
+    ReactDOM.render(
+      <Principal/>,
+      document.getElementById('marco')
+      );
+  </script>
 </body>
 </html>
 ```
