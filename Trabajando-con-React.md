@@ -99,5 +99,82 @@ npm start
 Si no tiene **npm**, use la siguiente referencia [https://www.npmjs.com/package/npm](https://www.npmjs.com/package/npm)
 
 
+## Instalando create-react-app
+
+Usar las instrucciones del siguiente [link ](https://github.com/facebookincubator/create-react-app)
+
+```
+npm install -g create-react-app
+
+```
+
+Después de instalar **create-react-app** se ejecuta añadiendo el nombre que se desee para el proyecto, en este caso el nombre será **ejemplo**:
+
+```
+create-react-app ejemplo 
+
+Creating a new React app in /home/liz/react/ejemplo.
+
+Installing packages. This might take a couple of minutes.
+Installing react, react-dom, and react-scripts...
+
+
+> uglifyjs-webpack-plugin@0.4.6 postinstall /home/liz/react/ejemplo/node_modules/uglifyjs-webpack-plugin
+> node lib/post_install.js
+
++ react@16.2.0
++ react-dom@16.2.0
++ react-scripts@1.0.17
+added 1152 packages in 570.883s
+
+Success! Created ejemplo at /home/liz/react/ejemplo
+Inside that directory, you can run several commands:
+
+  npm start
+    Starts the development server.
+
+  npm run build
+    Bundles the app into static files for production.
+
+  npm test
+    Starts the test runner.
+
+  npm run eject
+    Removes this tool and copies build dependencies, configuration files
+    and scripts into the app directory. If you do this, you can’t go back!
+
+We suggest that you begin by typing:
+
+  cd ejemplo
+  npm start
+
+Happy hacking!
+```
+El siguiente paso es entrar a la carpeta y lanzar el servidor.
+
+```
+cd ejemplo/
+npm start
+```
+
+recordar entrar a la carpeta del proyecto creado, después ejecutar **npm start**.
+
+Generalmente se lanza en el puerto 3000, en ocasiones si está ocupado el puerto puede lanzarse en otro, sin embargo, en este caso se indica la(s) direccion(es) donde puede visualizarse el proyecto.
+
+```
+
+Compiled successfully!
+
+You can now view ejemplo in the browser.
+
+  Local:            http://localhost:3000/
+  On Your Network:  http://192.168.213.108:3000/
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+```
+
+
+
 
 
