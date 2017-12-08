@@ -175,6 +175,8 @@ To create a production build, use npm run build.
 ```
 
 
+Se mostrará en el navegador algo como:
 
+![primer react app](https://github.com/moiseserg/webdev/blob/master/docs/images/reactPrimerApp.png)
 
 
