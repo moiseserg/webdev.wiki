@@ -17,12 +17,34 @@ Este sería el código fuente completo:
 import React, { Component } from 'react';
 
 class Principal extends Component{
-	render(){
-		return(
-				<h2>Hola desde componente Principal</h2>
-			)
-	}
+  render(){
+    return(
+	<h2>Hola desde componente Principal</h2>
+	 )
+   }
 }
 
 export default Principal;
 ```
+
+La línea:
+```
+export default Principal;
+```
+permite que el componente pueda invocarse desde otros archivos.
+
+
+Una importación del componente **Principal** puede ser:
+
+```Javascript
+import React from 'react';
+import ReactDOM from 'react-dom';
+import Principal from './Principal'
+import './index.css';
+
+ReactDOM.render(
+  <Principal />,
+  document.getElementById('root')
+);
+```
+
