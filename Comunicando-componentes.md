@@ -50,8 +50,7 @@ ReactDOM.render(
 ```
 
 
-Será modificado el archivo para renderizar un componente que será creado paso a paso. Empezaremos creando una clase que se llamará `Principal` en el archivo **Principal.js**.
-
+Será modificado el archivo para renderizar un componente que será creado paso a paso. Empezaremos creando una clase que se llamará `Principal` en el archivo **Principal.js**. Con un código como el siguiente:
 
 ```Javascript
 import React, { Component } from 'react';
@@ -76,5 +75,24 @@ export default Principal;
 ```
 
 
+Entonces, se modifica   **index.js**  para poder renderizar Principal con el siguiente código.
+
+```Javascript
+import React from 'react';
+import ReactDOM from 'react-dom';
+import Principal from './Principal';
+import './index.css';
+
+ReactDOM.render(
+  <Principal/>,
+  document.getElementById('root')
+);
+
+```
+
+Que obtiene como salida la página siguiente:
+
+
+![mobx01](https://github.com/moiseserg/webdev/blob/master/docs/images/mobx/reactMobx01.png)
 
 
