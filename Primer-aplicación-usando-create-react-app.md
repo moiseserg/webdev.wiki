@@ -136,3 +136,6 @@ ReactDOM.render(
 );
 
 ```
+
+
+![Salida](https://github.com/moiseserg/webdev/blob/master/docs/images/PrincipalSegundo.png)
