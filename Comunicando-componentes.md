@@ -92,7 +92,94 @@ ReactDOM.render(
 
 Que obtiene como salida la página siguiente:
 
-
 ![mobx01](https://github.com/moiseserg/webdev/blob/master/docs/images/mobx/reactMobx01.png)
+
+* Note que no se usa por ahora el código en **App.js**. 
+* Es importante que vea que los cambios que son guardados se muestran de manera automática en tiempo real en la aplicación web.
+
+
+
+### Creación del un controlador de datos
+
+
+Se creará un archivo  **Data.js**  que contendrá a la clase `Data`:
+
+```Javascript
+import { extendObservable } from 'mobx';
+
+class Data {
+	constructor(){
+		extendObservable(
+			this, 
+			{numero: 0}
+			);
+	}
+}
+
+var instanciaData = new Data;
+export default instanciaData;
+```
+
+En este caso,  `extendObservable`  permite crear una clase que instanciará objetos que pueden ser observados por otros componentes.
+
+* Más detalles de [extendObservable](https://mobx.js.org/refguide/extend-observable.html).
+* El constructor indica que el objeto actual contendrá un atributo *numero* cuyo valor inicial es `0`. Este atributo es el que será observado por otros componentes:
+
+
+```Javascript
+extendObservable(
+	this, 
+	{numero: 0}
+	);
+```
+
+Así mismo se va a mantener una instancia llamada `instanciaData` de la clase `Data`. Esta será accesible usando `import` desde otros archivos.
+```Javascript
+var instanciaData = new Data;
+export default instanciaData; 
+```
+
+
+Si se desea importar desde Principal, el código se modifica de la siguiente forma:
+
+
+```Javascript
+import React, { Component } from 'react';
+import instanciaData from './Data';
+
+class Principal extends Component{
+  render(){
+    return(
+    	<div>
+	        <h1> Estoy en principal </h1>
+	        <p> Valor: {instanciaData.numero} </p>
+        </div>
+      )
+  }
+}
+//para poder ser observado el componente desde afuera
+export default Principal;
+```
+
+Es importante notar que se importa el archivo **Data.js**, cuya información es accesible a través de la instancia llamada `instanciaData`
+
+
+```Javascript
+import instanciaData from './Data';
+```
+
+Para renderizar la propiedad `numero` contendida en `instanciaData`, se modifica el método `return` de la siguiente manera:
+
+
+```Javascript
+return(
+    	<div>
+	        <h1> Estoy en principal </h1>
+	        <p> Valor: {instanciaData.numero} </p>
+        </div>
+      )
+```
+
+
 
 
