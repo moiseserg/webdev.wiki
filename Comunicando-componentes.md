@@ -329,10 +329,9 @@ Al hacerlo, deberá tener funcionando correctamente el evento de *incrementar*.
 
 ![mobx04](https://github.com/moiseserg/webdev/blob/master/docs/images/mobx/reactMobx04.png)
 
-El proyecto terminado puede encontrarlo en
-
-[link](https://github.com/moiseserg/webdev/tree/master/docs/mobx/proyecto00)
+El proyecto terminado puede encontrarlo en [link](https://github.com/moiseserg/webdev/tree/master/docs/mobx/proyecto00)
 
 
 El objetivo de este ejercicio es mostrar cómo pueden comunicarse componentes usando la biblioteca de **mobx**, en este caso el observador es **Principal** y el elemento observable es **instanciaData**.
 
+Aquí un  [tutorial](https://mobx.js.org/index.html).
