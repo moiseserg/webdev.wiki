@@ -184,8 +184,75 @@ return(
 Se accede al valor usando llaves y el nombre de la variable, punto y el nombre del atributo:  `{instanciaData.numero}`.
 
 
+Se podrá visualizar la siguiente información en el navegador:
+
+![mobx01](https://github.com/moiseserg/webdev/blob/master/docs/images/mobx/reactMobx01.png)
 
 
+### Agregando botones para incrementar/decrementar numero
 
+Se crearán dos componentes que renderizaran un botón cada uno. El primer componente renderizará un botón con la leyenda `Incrementar`, el otro con `Decrementar`. 
+
+
+La clase *Incrementar* se codificará en el archivo **Incrementar.js**:
+
+```Javascript
+import React, { Component } from 'react';
+
+class Incrementar extends Component{
+	render(){
+		return(
+			<button>Incrementar </button>
+			)
+		}
+}
+
+export default Incrementar;
+```
+
+La clase *Decrementar* se codificará en el archivo **Decrementar.js**:
+
+
+```Javascript
+import React, { Component } from 'react';
+
+class Decrementar extends Component{
+	render(){
+		return(
+			<button>Decrementar </button>
+			)
+		}
+}
+
+export default Decrementar;
+```
+
+Para renderizarlos en Principal.js, se importan y se indica lo necesario en el método `render`.
+
+
+```Javascript
+import React, { Component } from 'react';
+import instanciaData from './Data';
+import Incrementar from './Incrementar';
+import Decrementar from './Decrementar';
+
+class Principal extends Component{
+  render(){
+    return(
+    	<div>
+	        <h1> Estoy en principal </h1>
+	        <p> Valor: {instanciaData.numero} </p>
+	        <Incrementar/>
+	        <Decrementar/>
+        </div>
+      )
+  }
+}
+
+export default Principal;
+```
+
+Con esto, se renderiza lo siguiente en la página:
+![mobx01](https://github.com/moiseserg/webdev/blob/master/docs/images/mobx/reactMobx03.png)
 
 
