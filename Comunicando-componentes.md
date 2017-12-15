@@ -116,7 +116,7 @@ class Data {
 	}
 }
 
-var instanciaData = new Data;
+var instanciaData = new Data();
 export default instanciaData;
 ```
 
@@ -135,7 +135,7 @@ extendObservable(
 
 Así mismo se va a mantener una instancia llamada `instanciaData` de la clase `Data`. Esta será accesible usando `import` desde otros archivos.
 ```Javascript
-var instanciaData = new Data;
+var instanciaData = new Data();
 export default instanciaData; 
 ```
 
@@ -186,7 +186,7 @@ Se accede al valor usando llaves y el nombre de la variable, punto y el nombre d
 
 Se podrá visualizar la siguiente información en el navegador:
 
-![mobx01](https://github.com/moiseserg/webdev/blob/master/docs/images/mobx/reactMobx01.png)
+![mobx02](https://github.com/moiseserg/webdev/blob/master/docs/images/mobx/reactMobx01.png)
 
 
 ### Agregando botones para incrementar/decrementar numero
@@ -253,6 +253,80 @@ export default Principal;
 ```
 
 Con esto, se renderiza lo siguiente en la página:
-![mobx01](https://github.com/moiseserg/webdev/blob/master/docs/images/mobx/reactMobx03.png)
+![mobx03](https://github.com/moiseserg/webdev/blob/master/docs/images/mobx/reactMobx03.png)
 
+
+Enseguida, se añadirá la funcionalidad de *incrementar/decrementar*. 
+
+Se modificará el archivo **Incrementar.js**:
+
+* Primero se modifica el método `return` añadiendo el evento `onClick` de tal forma que reaccione invocando a `sumar1`
+
+
+```Javascript
+<button onClick={
+		function(){
+			{instanciaData.sumar1()}
+		}
+	}   
+	> Incrementar </button>
+```
+
+Para que funcione, deberá importar a `instanciaData`, esto usando:
+
+
+```Javascript
+import instanciaData from './Data';
+```
+
+Por lo que el archivo **Incrementar.js** tendrá el siguiente contenido:
+
+```Javascript
+import React, { Component } from 'react';
+import instanciaData from './Data';
+
+class Incrementar extends Component{
+
+	 
+	render(){
+		return(
+				<button onClick={
+					function(){
+						{instanciaData.sumar1()}
+					}
+				}
+				>Incrementar </button>
+			)
+		}
+}
+
+export default Incrementar;
+```
+
+Sin embargo, si se prueba, aún no funciona el evento. Para esto, deberá indicar que Principal es el **observador** cambiando la última línea de **Principal.js** de:
+
+```Javascript
+export default  Principal;
+```
+
+a
+
+```Javascript
+export default observer(Principal);
+```
+
+Para poder indicar que `Principal` es un **observador**,  deberá agregar al inicio del archivo la siguiente línea.
+
+```Javascript
+import { observer } from 'mobx-react'
+```
+
+
+Al hacerlo, deberá tener funcionando correctamente el evento de *incrementar*.
+
+**Como ejercicio, haga los cambios necesarios para dar la funcionalidad al botón de Decrementar**.
+
+El proyecto terminado puede encontrarlo en
+
+[link](https://github.com/moiseserg/webdev/tree/master/docs/mobx/proyecto00)
 
