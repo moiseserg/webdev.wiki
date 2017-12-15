@@ -56,18 +56,18 @@ Se crea el archivo **Datos.js**  que permita definir una clase con atributos que
 import { extendObservable } from 'mobx';
 
 class Datos{
-	constructor(){
-		extendObservable(
-			this, 
-			{
-				tareas: 
-				["Importar archivos",
-				 "Crear clase",
-				 "Exportar la clase"
-				]
-			}
-		);
-	}
+  constructor(){
+    extendObservable(
+      this, 
+      {
+        tareas: 
+        ["Importar archivos",
+         "Crear clase",
+         "Exportar la clase"
+        ]
+      }
+    );
+  }
 }
 
 var iDatos = new Datos();
@@ -84,20 +84,20 @@ Se modificará el método `return` del archivo **Lista.js** para que renderize u
 
 
 ```Javascript
-	return(	<div>
-				<h3> Lista </h3>
-				<hr/>
-				<input/>
+  return(  <div>
+        <h3> Lista </h3>
+        <hr/>
+        <input/>
 
-				<div>
-					<div>
-						<ul>
-							<li>datos aqui </li>
-						</ul>
-					</div>				
-				</div>
-			</div>
-			)
+        <div>
+          <div>
+            <ul>
+              <li>datos aqui </li>
+            </ul>
+          </div>        
+        </div>
+      </div>
+      )
 ```
 
 
@@ -114,42 +114,42 @@ Se accesa a `iDatos.tareas` recorriéndolo con el método `forEach`, al procesar
 
 ```Javascript
 render(){
-		let listaUL = [];
-		iDatos.tareas.forEach(
-			function(valor, indice) {
-				listaUL.push(
-					<li key={indice}>
-						{valor}
-					</li>
-					)
-			}
-		);
-		return(...)
-}		
+    let listaUL = [];
+    iDatos.tareas.forEach(
+      function(valor, indice) {
+        listaUL.push(
+          <li key={indice}>
+            {valor}
+          </li>
+          )
+      }
+    );
+    return(...)
+}    
 ```
 
 
 El recorrido de los elementos en **tareas** también puede hacerse con una función flecha:
 
 ```Javascript
-	iDatos.tareas.forEach(
-		(valor, indice) => (
-			listaUL.push(
-				<li key={indice}>
-					{valor}
-				</li>
-				)
-		)
-	);
+  iDatos.tareas.forEach(
+    (valor, indice) => (
+      listaUL.push(
+        <li key={indice}>
+          {valor}
+        </li>
+        )
+    )
+  );
 ```
 
 Finalmente, para renderizar la variable **listaUL**  se cambia el contenido de  la etiqueta **ul** en el método `return`
 
 
 ```Javascript
-	<ul>
-		{listaUL}
-	</ul>
+  <ul>
+    {listaUL}
+  </ul>
 ```
 
 
@@ -160,33 +160,32 @@ import React, { Component } from 'react';
 import iDatos from './Datos'
 
 class Lista extends Component{
-	render(){
-		let listaUL = [];
-		iDatos.tareas.forEach(
-			function(valor, indice) {
-				listaUL.push(
-					<li key={indice}>
-						{valor}
-					</li>
-					)
-			}
-		);
-		return(
-			<div>
-				<h3> Lista </h3>
-				<hr/>
-				<input/>
-				<div>
-					<div>
-						<ul>
-							{listaUL}
-						</ul>
-					</div>				
-				</div>
-
-			</div>
-			)
-	}
+  render(){
+    let listaUL = [];
+    iDatos.tareas.forEach(
+      function(valor, indice) {
+        listaUL.push(
+          <li key={indice}>
+            {valor}
+          </li>
+          )
+      }
+    );
+    return(
+      <div>
+        <h3> Lista </h3>
+        <hr/>
+        <input/>
+        <div>
+          <div>
+            <ul>
+              {listaUL}
+            </ul>
+          </div>        
+        </div>
+      </div>
+      )
+  }
 }
 export default Lista;
 ```
