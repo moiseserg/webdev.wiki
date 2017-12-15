@@ -11,13 +11,13 @@ Se hereda de `Component` una clase que servirá para mostrar la lista:
 import React, { Component } from 'react';
 
 class Lista extends Component{
-	render(){
-		return(
-			<div>
-				<h3> Lista </h3>
-			</div>
-			)
-	}
+   render(){
+      return(
+         <div>
+            <h3> Lista </h3>
+         </div>
+         )
+   }
 }
 export default Lista;
 ```
@@ -46,4 +46,5 @@ ReactDOM.render(
 Después de probar, debería apreciarse una página como la siguiente:
 
 
+ ![salida](https://github.com/moiseserg/webdev/blob/master/docs/images/mobxLista/lista00.png)
 
