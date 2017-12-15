@@ -195,3 +195,164 @@ La página deberá desplegar algo como lo siguiente:
 ![salida](https://github.com/moiseserg/webdev/blob/master/docs/images/mobxLista/lista01.png)
 
 
+
+## Modificando Datos.js para agregar un elemento a la lista de tareas
+
+Se agregará la función `agregarTarea` que insertará un elemento  recibido como parámetro al final del arreglo **tareas**.
+
+```Javascript
+     agregarTarea(tarea){
+          //console.log(tarea);
+          this.tareas.push(tarea);
+     }
+```
+
+Puede usarse un `console.log` para monitorear que se esté ejecutando la función correctamente.
+
+La clase **Datos** quedaría con el siguiente contenido:
+
+```Javascript
+import { extendObservable } from 'mobx';
+
+class Datos{
+
+     agregarTarea(tarea){
+          //console.log(tarea);
+          this.tareas.push(tarea);
+     }
+
+     constructor(){
+          extendObservable(
+               this, 
+               {
+                    tareas: 
+                    ["Importar archivos",
+                     "Crear clase",
+                     "Exportar la clase"
+                    ]
+               }
+          );
+     }
+
+}
+
+var iDatos = new Datos();
+export default iDatos;
+
+```
+
+## Agregando un evento al `input` que permita agregar elementos a la lista.
+
+Se agrega a la clase **Lista** un método para agregar un elemento a `iDatos.tareas`, pero antes probaremos el evento usando `console.log`.
+
+```Javascript
+     agregarItemLista(evento){
+          console.log(evento);
+          console.log(evento.which);
+     }
+```
+
+
+El método return se modifica para que se ejecute cada vez que se presiona una tecla:
+
+```Javascript
+     <input onKeyPress={this.agregarItemLista.bind(this)} />
+```
+
+Si de monitorea la ejecución, se puede ver algo como:
+
+![salida](https://github.com/moiseserg/webdev/blob/master/docs/images/mobxLista/lista02evento.png)
+
+
+Se puede usar `evento.which` para saber qué tecla fue presionada, en este caso, es común que al presionar **enter** (valor 13) se borre el contenido para esto podemos mostrarlo en la consola, y enseguida borrarlo:
+
+```Javascript
+     agregarItemLista(evento){
+          //console.log(evento);
+          //console.log(evento.which);
+          if(evento.which === 13){
+               console.log(evento.target.value);
+               evento.target.value="";
+          }
+     }
+```
+
+Para realizar el cambio en  `iDatos.tareas`, se deberá invocar a al método `agregarTarea`, enviándole la cadena contenida en el campo de texto.
+
+```Javascript
+     agregarItemLista(evento){
+          if(evento.which === 13){
+               iDatos.agregarTarea(evento.target.value);
+               evento.target.value="";
+          }
+     }
+```
+
+
+Falta hacer que Lista sea observable, para ello se modifica la última línea:
+
+```Javascript
+export default observer(Lista);
+```
+
+Recordar que debe importarse `observer` desde `'mobx-react'`
+```Javascript
+import {observer} from 'mobx-react';
+```
+
+El código completo de **Lista.js** se muestra enseguida:
+
+```Javascript
+import React, { Component } from 'react';
+import iDatos from './Datos';
+import {observer} from 'mobx-react';
+
+class Lista extends Component{
+
+     agregarItemLista(evento){
+          if(evento.which === 13){
+               iDatos.agregarTarea(evento.target.value);
+               evento.target.value="";
+          }
+     }
+
+     render(){
+
+          let listaUL = [];
+
+          iDatos.tareas.forEach(
+               function(valor, indice) {
+                    listaUL.push(
+                         <li key={indice}>
+                              {valor}
+                         </li>
+                         )
+               }
+          );
+
+          return(
+               <div>
+                    <h3> Lista </h3>
+                    <hr/>
+                    <input onKeyPress={this.agregarItemLista.bind(this)} />
+
+                    <div>
+                         <div>
+                              <ul>
+                                   {listaUL}
+                              </ul>
+                         </div>                    
+                    </div>
+
+               </div>
+               )
+     }
+}
+
+export default observer(Lista);
+```
+
+Ahora puede agregar elementos a la lista de manera dinámica:
+
+![salida](https://github.com/moiseserg/webdev/blob/master/docs/images/mobxLista/lista03conObserver.png)
+
