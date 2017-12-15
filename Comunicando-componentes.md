@@ -181,5 +181,11 @@ return(
 ```
 
 
+Se accede al valor usando llaves y el nombre de la variable, punto y el nombre del atributo:  `{instanciaData.numero}`.
+
+
+
+
+
 
 
