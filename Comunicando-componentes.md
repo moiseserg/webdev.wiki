@@ -303,7 +303,7 @@ class Incrementar extends Component{
 export default Incrementar;
 ```
 
-La función sumar1 aún no está definida, deberá hacerse en el archivo **Data.js**:
+La función `sumar1` aún no está definida, deberá hacerse en el archivo **Data.js**:
 
 ```Javascript
 import { extendObservable } from 'mobx';
@@ -329,6 +329,7 @@ export default instanciaData;
 ```
 
 
+Así mismo, para la funcionalidad de `restar1`, se agregó el método que es usado para el otro botón. 
 Sin embargo, si se prueba, aún no funciona el evento. Para esto, deberá indicar que Principal es el **observador** cambiando la última línea de **Principal.js** de:
 
 ```Javascript
