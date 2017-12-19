@@ -356,6 +356,7 @@ Ahora puede agregar elementos a la lista de manera dinámica:
 
 ![salida](https://github.com/moiseserg/webdev/blob/master/docs/images/mobxLista/lista03conObserver.png)
 
+
 # Eliminando elementos al hacer click  sobre ellos.
 
  
@@ -382,4 +383,7 @@ listaUL.push(
 	</li>
 	)
 ```
+
+Con esto, el funcionamiento obtenido es que al hacer click sobre los elementos de la lista, éstos detectan el evento y eliminan el elemento **li**, y  a través del atributo *key* se elimina el elemento (que corresponde con el índice en el arreglo controlado en **tareas**).
+
 
