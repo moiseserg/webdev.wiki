@@ -356,3 +356,30 @@ Ahora puede agregar elementos a la lista de manera dinámica:
 
 ![salida](https://github.com/moiseserg/webdev/blob/master/docs/images/mobxLista/lista03conObserver.png)
 
+# Eliminando elementos al hacer click  sobre ellos.
+
+ 
+
+Se agrega el método para eliminar un elemento del arreglo **tareas** en **Datos.js**. 
+* La función `splice` recibe como parámetros el índice en que se inicia la eliminacíón de elementos y la cantidad de ellos.
+[referencia splice](https://www.w3schools.com/jsref/jsref_splice.asp)
+
+```Javascript
+	eliminarTarea(indice){
+		this.tareas.splice(indice, 1);
+	}
+```
+
+En **Datos.js**, al insertar elementos a `listaUL`, se agrega el evento que detecte un click.
+Para esto se declara una función que invoque a `eliminarTarea` dentro de la instancia de `iDatos`.
+
+```Javascript
+listaUL.push(
+	<li onClick={function(){iDatos.eliminarTarea(indice)}} 
+
+		key={indice}>
+		{valor}
+	</li>
+	)
+```
+
