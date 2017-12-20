@@ -243,23 +243,62 @@ export default iDatos;
 ```
 
 
+## Uso de la clase Datos para renderizar los los diferentes tipos de productos.
+
+Para simplificar el desarrollo se creará una clase para cada categoria, de tal forma que cada categoria procese sus propios productos.
+
+```Javascript
+import React, { Component } from 'react';
+
+class Ensaladas extends Component{
+
+	render(){
+		return(
+			<div>
+				 Ensaladas
+			</div>
+		)
+	}
+}
+
+export default Ensaladas
+```
+
+De manera análoga se crearán las clases para el resto de categorias.
+
+Para renderizar las categorias, cada una debe importarse en **Principal.js**
+
+
+```Javascript
+import Ensaladas from './Ensaladas'
+import Pizzas from './Pizzas'
+import Pastas from './Pastas'
+import Bebidas from './Ensaladas'
+```
+
+
+ ... y enseguida como tal invocarse desde el método `return` 
 
 
 
 ```Javascript
+return(
+    	<div className="container">
+         <div className="row page-header">         
+           ...
+         </div> 
 
+         <div className="row">
+          <Pizzas />
+          <Ensaladas />
+          <Pastas />
+          <Bebidas />
+         </div>
+       </div>
+      )
 ```
 
 
 
-
-
-```Javascript
-
-```
-
-
-
-
-
+![pizzeria heder](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/mostrandoCategorias.png)
 
