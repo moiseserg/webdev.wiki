@@ -1,6 +1,9 @@
 ## Agregar bootstrap según las instrucciones:
 
-[Agregar bootstrap](https://github.com/mobxjs/create-react-app-mobx#adding-bootstrap)
+Es importante revisen las siguientes ligas:
+* [Agregar bootstrap](https://github.com/mobxjs/create-react-app-mobx#adding-bootstrap)
+* [Agregar una hoja de estilo](https://github.com/mobxjs/create-react-app-mobx#adding-a-stylesheet)
+* [Agregar imágenes y fuentes](https://github.com/mobxjs/create-react-app-mobx#adding-images-and-fonts)
 
 Se instala bootstrap usando NPM:
 ```shell
