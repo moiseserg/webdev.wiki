@@ -96,12 +96,18 @@ export default Principal;
     	<div className="container">
          <div className="row page-header">         
             <div className="col-xs-4 col-md-2 col-lg-2">         
-    ...
+              ...
+            </div>
+            <div className="col-xs-6 col-md-6  col-lg-6">         
+              ...
+            </div>
+         </div> 
+       </div>
+      )
 ```
 
 
 * Se carga la imagen **pizza.png**, que será accesada mediante el objeto `logo`. Tenga en cuenta la siguiente estructura de archivos:
-
 
 ```
 └── src
