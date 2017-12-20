@@ -88,7 +88,7 @@ class Principal extends Component{
 export default Principal;
 ```
 
-* Se usa una  estructura de grids definida en *bootstrap*,  que indica que se debe tener un elemento de la clase  `container`, que debe contener otro de la clase `row` y los elementos divididos que indiquen como se renderizan a 12 columnas en diferentes tamaños de pantallas (ver ![link](https://getbootstrap.com/docs/3.3/css/#grid) para más detalles):
+* Se usa una  estructura de grids definida en *bootstrap*,  que indica que se debe tener un elemento de la clase  `container`, que debe contener otro de la clase `row` y los elementos divididos que indiquen como se renderizan a 12 columnas en diferentes tamaños de pantallas (ver [link](https://getbootstrap.com/docs/3.3/css/#grid) para más detalles):
 
 ```Javascript
     return(
@@ -169,10 +169,11 @@ body {
 ```
 Como se puede apreciar, las fuentes están en la carpeta `src/fonts`.
 
-Se puede usar las herramientas de desarrollo del navegador para inspeccionar el código en tiempo real.
+* Se puede usar las herramientas de desarrollo del navegador para inspeccionar el código en tiempo real.
 
 ![debugger](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/claseTitulo.png)
 
+En este caso, se aprecia que al elemento **p** tiene la clase `titulo`, a la derecha se aprecian los atributos de la clase.
 
 
 
