@@ -210,7 +210,7 @@ class Datos{
 					{ id: 1,
 					  categ: 1,
 					  nombre: 'NUMERO UNO', 
-					  descripcion: 'Sausage, Pepperoni, Onions, Peppers, Mushrooms, Chunky Tomato Sauce, Mozzarella And Romano.', 
+					  descripcion: 'Sausage, Pepperoni, Onions, ...', 
 					  imagen: 'numero-uno.jpg', 
 					  precio: 180
 					},
@@ -218,7 +218,7 @@ class Datos{
 					{ id: 27,
 					  categ: 3,
 					  nombre: 'CLASSIC COBB', 
-					  descripcion: 'Mixed Greens, Gorgonzola, Chicken Breast, Diced Avocado, Tomatoes, Egg, Bacon And Avocado-Ranch Dressing.', 
+					  descripcion: 'Mixed Greens, Gorgonzola, Chicken Breast ...', 
 					  imagen: 'classic-cobb.jpg', 
 					  precio: 190
 					}
@@ -234,6 +234,7 @@ export default iDatos;
 ```
 
 
+## Uso de la clase Datos para mostrar las categorias como un menú.
 
 
 
