@@ -7,4 +7,6 @@
 * [Creación de una lista dinámica](https://github.com/moiseserg/webdev/wiki/Lista-din%C3%A1mica-con-inserciones-y-eliminaciones)
 * [Agregando bootstrap a la aplicación Mobx](https://github.com/moiseserg/webdev/wiki/Agregando-bootstrap-a-mobx)
 
+Proyecto: **Pizzeria**
 
+* [Encabezado](https://github.com/moiseserg/webdev/wiki/Proyecto:-Pizzeria)
