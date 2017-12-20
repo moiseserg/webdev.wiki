@@ -1,9 +1,9 @@
 Se desea inicialmente crear el siguiente encabezado para la página. Las siguientes imágenes muestran el encabezado de la página usando bootstrap en mozilla y chrome.
 
 
-![pizzeria heder](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/pizza01chrome.png)
-
 ![pizzeria heder](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/pizza01moz.png)
+
+![pizzeria heder](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/pizza01chrome.png)
 
 ### Archivo index.js
 
@@ -49,7 +49,6 @@ import './css/font-awesome.css'
 
 ```Javascript
 import Principal from './Principal';
-
 ```
 
 y se renderiza:
@@ -114,6 +113,7 @@ export default Principal;
     ├── App.css
     ├── App.js
     ├── Counter.js
+    ├── index.css
     ├── index.js
     ├── Principal.js
     ├── css
@@ -145,6 +145,35 @@ Note el renderizado usanddo el identificador **logo**, además se añade la clas
 ```
 
 
+* El archivo **index.css** también fue modificado para agregar otros estilos, como la clase `titulo` y otros tipos de letra:
+
+
+```Javascript
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+ 
+@font-face {
+    font-family: 'drift';
+    src: url('./fonts/drift.ttf');
+}
+
+.titulo{
+    color: darkred;
+    text-align: center;
+    font: bold 50px drift;
+    text-shadow: rgb(100,100,150) 3px 3px 5px;
+}
+```
+Como se puede apreciar, las fuentes están en la carpeta `src/fonts`.
+
+Se puede usar las herramientas de desarrollo del navegador para inspeccionar el código en tiempo real.
+
+![debugger](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/claseTitulo.png)
+
+
 
 
 
@@ -159,6 +188,23 @@ Note el renderizado usanddo el identificador **logo**, además se añade la clas
 ```Javascript
 
 ```
+
+
+
+
+
+```Javascript
+
+```
+
+
+
+
+
+```Javascript
+
+```
+
 
 
 
