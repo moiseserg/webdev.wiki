@@ -72,7 +72,7 @@ import logo from './imgs/pizza.png';
 class Principal extends Component{
   render(){    
     return(
-    	<div className="container">
+      <div className="container">
          <div className="row page-header">         
             <div className="col-xs-4 col-md-2 col-lg-2">         
               <img src={logo} alt="Logo pizzas" className="img-responsive" /> 
@@ -92,7 +92,7 @@ export default Principal;
 
 ```Javascript
     return(
-    	<div className="container">
+      <div className="container">
          <div className="row page-header">         
             <div className="col-xs-4 col-md-2 col-lg-2">         
               ...
@@ -189,43 +189,43 @@ Estas se van a renderizar como parte de un menú para visualizar alguno de estos
 ```Javascript
 import { extendObservable } from 'mobx';
 
-class Datos{	 
+class Datos{   
 
-	constructor(){
-		extendObservable(
-			this, 
-			{
-				categorias: 
-				[{categ: 1,
-				descripcion: "pizzas"},
-				{categ: 2,
-				descripcion: "pastas"},
-				{categ: 3,
-				descripcion: "ensaladas"},
-				{categ: 4,
-				descripcion: "bebidas"}
-				],
+  constructor(){
+    extendObservable(
+      this, 
+      {
+        categorias: 
+        [{categ: 1,
+        descripcion: "pizzas"},
+        {categ: 2,
+        descripcion: "pastas"},
+        {categ: 3,
+        descripcion: "ensaladas"},
+        {categ: 4,
+        descripcion: "bebidas"}
+        ],
 
-				productos:[
-					{ id: 1,
-					  categ: 1,
-					  nombre: 'NUMERO UNO', 
-					  descripcion: 'Sausage, Pepperoni, Onions, ...', 
-					  imagen: 'numero-uno.jpg', 
-					  precio: 180
-					},
-					...					
-					{ id: 27,
-					  categ: 3,
-					  nombre: 'CLASSIC COBB', 
-					  descripcion: 'Mixed Greens, Gorgonzola, Chicken Breast ...', 
-					  imagen: 'classic-cobb.jpg', 
-					  precio: 190
-					}
-				]
-			}
-		);
-	}
+        productos:[
+          { id: 1,
+            categ: 1,
+            nombre: 'NUMERO UNO', 
+            descripcion: 'Sausage, Pepperoni, Onions, ...', 
+            imagen: 'numero-uno.jpg', 
+            precio: 180
+          },
+          ...          
+          { id: 27,
+            categ: 3,
+            nombre: 'CLASSIC COBB', 
+            descripcion: 'Mixed Greens, Gorgonzola, Chicken Breast ...', 
+            imagen: 'classic-cobb.jpg', 
+            precio: 190
+          }
+        ]
+      }
+    );
+  }
 
 }
 
