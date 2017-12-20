@@ -44,6 +44,101 @@ import './css/font-awesome.css'
  ![Estructura archivos](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/estructuraArchivos.png)
 
 
+* Se importa `Principal` 
+
+
+```Javascript
+import Principal from './Principal';
+
+```
+
+y se renderiza:
+
+```Javascript
+ReactDOM.render(
+  <Principal/>,
+  document.getElementById('root')
+);
+```
+
+### Código de Principal.js
+
+Hasta este punto no se ha creado **Principal.js**, este archivo generará el contenido usando componentes de *bootstrap*.
+
+
+```Javascript
+import React, { Component } from 'react';
+import logo from './imgs/pizza.png';
+
+class Principal extends Component{
+  render(){    
+    return(
+    	<div className="container">
+         <div className="row page-header">         
+            <div className="col-xs-4 col-md-2 col-lg-2">         
+              <img src={logo} alt="Logo pizzas" className="img-responsive" /> 
+            </div>
+            <div className="col-xs-6 col-md-6  col-lg-6">         
+              <h3 className="titulo"> Pizza Pizza!!   </h3>
+            </div>
+         </div> 
+       </div>
+      )
+  }
+}
+export default Principal;
+```
+
+* Se usa una  estructura de grids definida en *bootstrap*,  que indica que se debe tener un elemento de la clase  `container`, que debe contener otro de la clase `row` y los elementos divididos que indiquen como se renderizan a 12 columnas en diferentes tamaños de pantallas (ver ![link](https://getbootstrap.com/docs/3.3/css/#grid) para más detalles):
+
+```Javascript
+    return(
+    	<div className="container">
+         <div className="row page-header">         
+            <div className="col-xs-4 col-md-2 col-lg-2">         
+    ...
+```
+
+
+* Se carga la imagen **pizza.png**, que será accesada mediante el objeto `logo`. Tenga en cuenta la siguiente estructura de archivos:
+
+
+```
+└── src
+    ├── App.css
+    ├── App.js
+    ├── Counter.js
+    ├── index.js
+    ├── Principal.js
+    ├── css
+    │   ├── font-awesome.css
+    │   └── font-awesome.min.css
+    ├── fonts
+    │   ├── drift.ttf
+    │   ├── FontAwesome.otf
+    │   ├── fontawesome-webfont.eot
+    │   ├── fontawesome-webfont.svg
+    │   ├── fontawesome-webfont.ttf
+    │   ├── fontawesome-webfont.woff
+    │   ├── fontawesome-webfont.woff2
+    ├── imgs
+    │   ├── berry-goat-cheese.jpg
+    │   ├── pizza.png
+```
+
+Entonces se importa la imagen con la siguiente línea.
+
+```Javascript
+import logo from './imgs/pizza.png';
+```
+
+
+Note el renderizado usanddo el identificador **logo**, además se añade la clase `img-responsive` de *bootstrap*, de esta forma la imagen se hace responsiva al tamaño de la pantalla. 
+```Javascript
+              <img src={logo} alt="Logo pizzas" className="img-responsive" /> 
+```
+
+
 
 
 
@@ -54,12 +149,6 @@ import './css/font-awesome.css'
 
 
 
-```Javascript
-
-```
-
-
-
 
 ```Javascript
 
@@ -68,14 +157,4 @@ import './css/font-awesome.css'
 
 
 
-```Javascript
-
-```
-
-
-
-
-```Javascript
-
-```
 
