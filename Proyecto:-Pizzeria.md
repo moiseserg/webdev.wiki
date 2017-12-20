@@ -148,7 +148,7 @@ Note el renderizado usanddo el identificador **logo**, además se añade la clas
 * El archivo **index.css** también fue modificado para agregar otros estilos, como la clase `titulo` y otros tipos de letra:
 
 
-```Javascript
+```CSS
 body {
   margin: 0;
   padding: 0;
