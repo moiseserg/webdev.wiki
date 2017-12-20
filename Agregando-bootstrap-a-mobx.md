@@ -58,11 +58,13 @@ return(
 	)
 ```
 
+**Importante:** no olvidar que class es una palabra reservada de JS, por lo que se usará el atributo `className` para asignar las clases de `bootstrap`.
 
+### Otra forma de importar bootstrap a los proyectos
 
-Otra forma es usar el CDN, [link](https://github.com/mobxjs/create-react-app-mobx#adding-images-and-fonts)
+Otra forma es usar el CDN, [link](https://getbootstrap.com/docs/3.3/getting-started/)
 
-y modificar el archivo **index.html** que está en el origen del proyecto (abajo de la carpeta **src**:
+y modificar el archivo **index.html** que está en el origen del proyecto (abajo de la carpeta **src**):
 
 ```html 
 <!-- Latest compiled and minified CSS -->
@@ -71,8 +73,7 @@ y modificar el archivo **index.html** que está en el origen del proyecto (abajo
 <!-- Optional theme -->
 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css" integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp" crossorigin="anonymous">
 
-<!-- Latest compiled and minified JavaScript -->
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
 ```
+
 
 
