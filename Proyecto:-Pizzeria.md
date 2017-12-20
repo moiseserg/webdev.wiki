@@ -176,10 +176,61 @@ Como se puede apreciar, las fuentes están en la carpeta `src/fonts`.
 En este caso, se aprecia que al elemento **p** tiene la clase `titulo`, a la derecha se aprecian los atributos de la clase.
 
 
+# Creación de una clase como capa de datos
+
+Se crea el archivo **Datos.js** que tendrá la información *observable* por **Principal**.
+
+En este caso, se tiene un atributo llamado categorias con 4 elementos:
+**pizzas**, **pastas**, **ensaladas** y **bebidas**.
+
+Estas se van a renderizar como parte de un menú para visualizar alguno de estos tipos de productos. Así mismo,  está el atributo productos que contiene información detallada de productos(de ejemplo) con propiedades como: **id**, **categ**, ...
 
 
 ```Javascript
+import { extendObservable } from 'mobx';
 
+class Datos{	 
+
+	constructor(){
+		extendObservable(
+			this, 
+			{
+				categorias: 
+				[{categ: 1,
+				descripcion: "pizzas"},
+				{categ: 2,
+				descripcion: "pastas"},
+				{categ: 3,
+				descripcion: "ensaladas"},
+				{categ: 4,
+				descripcion: "bebidas"}
+				],
+
+				productos:[
+					{ id: 1,
+					  categ: 1,
+					  nombre: 'NUMERO UNO', 
+					  descripcion: 'Sausage, Pepperoni, Onions, Peppers, Mushrooms, Chunky Tomato Sauce, Mozzarella And Romano.', 
+					  imagen: 'numero-uno.jpg', 
+					  precio: 180
+					},
+					...					
+					{ id: 27,
+					  categ: 3,
+					  nombre: 'CLASSIC COBB', 
+					  descripcion: 'Mixed Greens, Gorgonzola, Chicken Breast, Diced Avocado, Tomatoes, Egg, Bacon And Avocado-Ranch Dressing.', 
+					  imagen: 'classic-cobb.jpg', 
+					  precio: 190
+					}
+				]
+			}
+		);
+	}
+
+}
+
+var iDatos = new Datos();
+export default iDatos;
 ```
 
 
