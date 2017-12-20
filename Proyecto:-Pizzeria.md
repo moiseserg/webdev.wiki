@@ -5,7 +5,73 @@ Se desea inicialmente crear el siguiente encabezado para la página. Las siguien
 
 ![pizzeria heder](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/pizza01moz.png)
 
+### Archivo index.js
+
+El archivo que realiza el renderizado de todo el proyecto. 
+
+
+```Javascript
+import React from 'react';
+import ReactDOM from 'react-dom';
+import 'bootstrap/dist/css/bootstrap.css';
+import 'bootstrap/dist/css/bootstrap-theme.css';
+import './css/font-awesome.css' 
+
+import Principal from './Principal';
+import './index.css';
+
+
+ReactDOM.render(
+  <Principal/>,
+  document.getElementById('root')
+);
+```
+
+
+Notar los siguientes elementos:
+* Importación de las bibliotecas de bootstrap:
+```Javascript
+import 'bootstrap/dist/css/bootstrap.css';
+import 'bootstrap/dist/css/bootstrap-theme.css';
+```
+* Importación de *awesome fonts* (si se desea usar [bootstrap 4](https://getbootstrap.com/docs/4.0/getting-started/introduction/), recordar que los ejemplos están hechos sobre [bootstrap 3](https://getbootstrap.com/docs/3.3/components/)). De hacer lo anterior, se tendrían que importar los elementos de bootstrap desde el **index.html**.
+
+```Javascript
+import './css/font-awesome.css' 
+```
 
 
 
+
+```Javascript
+
+```
+
+
+
+
+```Javascript
+
+```
+
+
+
+
+```Javascript
+
+```
+
+
+
+
+```Javascript
+
+```
+
+
+
+
+```Javascript
+
+```
 
