@@ -5,4 +5,6 @@
 * [Primer aplicación usando create react app](https://github.com/moiseserg/webdev/wiki/Primer-aplicaci%C3%B3n-usando-create-react-app)
 * [Comunicando componentes + Mobx](https://github.com/moiseserg/webdev/wiki/Comunicando-componentes)
 * [Creación de una lista dinámica](https://github.com/moiseserg/webdev/wiki/Lista-din%C3%A1mica-con-inserciones-y-eliminaciones)
+* [Agregando bootstrap a la aplicación Mobx](https://github.com/moiseserg/webdev/wiki/Agregando-bootstrap-a-mobx)
+
 
