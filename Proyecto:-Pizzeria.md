@@ -317,35 +317,35 @@ class Pizzas extends Component{
 
 	render(){
 
-		let lista=[];
+    let lista=[];
 
-		iDatos.productos.forEach(
+    iDatos.productos.forEach(
 
-			(valor, indice) => (	
+      (valor, indice) => (  
 
-					lista.push(
-						<div className="col-sm-6 col-md-4 col-lg-3 thumbObjeto" key={indice}>
-							<div className="thumbnail">
-								<img src={th}  alt={valor.imagen}/>
-								<div className="caption">
-									<h5>{valor.nombre}</h5>
-									<p>{valor.descripcion}</p>
-									<p><a href="#" className="btn btn-primary" 
-										role="button">Agregar</a> 
-									</p>
-								</div>	
-							</div>	
-						</div>
-						)
-			)
-		)
+          lista.push(
+            <div className="col-sm-6 col-md-4 col-lg-3 thumbObjeto" key={indice}>
+              <div className="thumbnail">
+                <img src={th}  alt={valor.imagen}/>
+                <div className="caption">
+                  <h5>{valor.nombre}</h5>
+                  <p>{valor.descripcion}</p>
+                  <p><a href="#" className="btn btn-primary" 
+                    role="button">Agregar</a> 
+                  </p>
+                </div>  
+              </div>  
+            </div>
+            )
+      )
+    )
 
-		return(
-			<div>
-				 {lista}
-			</div>
-		)
-	}
+    return(
+      <div>
+         {lista}
+      </div>
+    )
+  }
 }
 
 export default Pizzas
