@@ -298,7 +298,71 @@ return(
       )
 ```
 
-
+Debe visualizarse el texto que se imprime en cada clase.
 
 ![pizzeria heder](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/mostrandoCategorias.png)
+
+
+Se usará la clase  [thumbnails](https://getbootstrap.com/docs/3.3/components/#thumbnails-custom-content) de bootstrap 3 para mostrar cada producto.
+
+
+
+```Javascript
+import React, { Component } from 'react';
+import iDatos from './Datos'
+
+import th from './imgs/thumb.jpg'
+
+class Pizzas extends Component{
+
+	render(){
+
+		let lista=[];
+
+		iDatos.productos.forEach(
+
+			(valor, indice) => (	
+
+					lista.push(
+						<div className="col-sm-6 col-md-4 col-lg-3 thumbObjeto" key={indice}>
+							<div className="thumbnail">
+								<img src={th}  alt={valor.imagen}/>
+								<div className="caption">
+									<h5>{valor.nombre}</h5>
+									<p>{valor.descripcion}</p>
+									<p><a href="#" className="btn btn-primary" 
+										role="button">Agregar</a> 
+									</p>
+								</div>	
+							</div>	
+						</div>
+						)
+			)
+		)
+
+		return(
+			<div>
+				 {lista}
+			</div>
+		)
+	}
+}
+
+export default Pizzas
+```
+
+Note que hay que filtrar sólo los elementos que son de la categoria **Pizzas**.
+
+![pizzeria heder](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/renderingPizzas.png)
+
+
+
+```Javascript
+
+```
+
+
+
+
+
 
