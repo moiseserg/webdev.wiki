@@ -10,3 +10,4 @@
 Proyecto: **Pizzeria**
 
 * [Encabezado](https://github.com/moiseserg/webdev/wiki/Proyecto:-Pizzeria)
+* [Clase para capa de datos](https://github.com/moiseserg/webdev/wiki/Proyecto:-Pizzeria#creaci%C3%B3n-de-una-clase-como-capa-de-datos)
