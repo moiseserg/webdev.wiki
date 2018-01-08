@@ -29,7 +29,7 @@ ReactDOM.render(
 
 
 Notar los siguientes elementos:
-* Importación de las bibliotecas de bootstrap:
+* Importación de las bibliotecas de bootstrap (para usar *bootstrap 3*):
 ```Javascript
 import 'bootstrap/dist/css/bootstrap.css';
 import 'bootstrap/dist/css/bootstrap-theme.css';
@@ -62,7 +62,7 @@ ReactDOM.render(
 
 ### Código de Principal.js
 
-Hasta este punto no se ha creado **Principal.js**, este archivo generará el contenido usando componentes de *bootstrap*.
+Hasta este punto no se ha creado **Principal.js**, este archivo generará el contenido usando componentes de *bootstrap 3*.
 
 
 ```Javascript
@@ -166,6 +166,12 @@ body {
     font: bold 50px drift;
     text-shadow: rgb(100,100,150) 3px 3px 5px;
 }
+
+
+.barraTitulo{
+  border-radius: 20px 10% / 10px 2em 30px 5em;
+   box-shadow: 10px 10px 5px #aaaaaa;
+}
 ```
 Como se puede apreciar, las fuentes están en la carpeta `src/fonts`.
 
@@ -174,6 +180,52 @@ Como se puede apreciar, las fuentes están en la carpeta `src/fonts`.
 ![debugger](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/claseTitulo.png)
 
 En este caso, se aprecia que al elemento **p** tiene la clase `titulo`, a la derecha se aprecian los atributos de la clase.
+
+
+
+### Si se usa bootstrap 4, 
+
+```Javascript
+import React, { Component } from 'react';
+import logo from './imgs/pizza.png';
+
+import Pizzas from './Pizzas'
+
+class Principal extends Component{
+  render(){    
+
+    return(
+      <div className="container">
+         <div className="row  barraTitulo mt-3 mb-5">         
+            <div className="col-1"></div>         
+            <div className="col-xs-2 col-md-2 col-lg-2">         
+              <img src={logo} alt="Logo pizzas" className="img-fluid"/> 
+            </div>
+            <div className="col-xs-8 col-md-8  col-lg-8">         
+              <p className="titulo py-3"> Pizza Pizza!!   </p>
+            </div>
+            <div className="col-1"></div>
+         </div> 
+
+         <div className="row">
+          
+            <Pizzas />
+           
+         </div>
+       </div>
+      )
+  }
+}
+
+export default Principal;
+``` 
+
+
+* Para  insertar la imagen, y que se adapte al tamaño de sus contenedores se usa `img-fluid`, como se aprecia en el siguiente fragmento:
+
+```Javascript
+<img src={logo} alt="Logo pizzas" className="img-fluid"/>
+``` 
 
 
 # Creación de una clase como capa de datos
@@ -277,7 +329,7 @@ import Bebidas from './Ensaladas'
 ```
 
 
- ... y enseguida como tal invocarse desde el método `return` 
+ ... y enseguida,  como tal invocarse desde el método `return` 
 
 
 
@@ -357,10 +409,60 @@ Note que hay que filtrar sólo los elementos que son de la categoria **Pizzas**.
 
 
 
-```Javascript
+Si se desea usar **Card** de bootstrap 4, se puede usar el siguiente código para renderizar el contenido 
 
+```Javascript
+import React, { Component } from 'react';
+import iDatos from './Datos'
+import th from './imgs/thumb.jpg'
+
+class Pizzas extends Component{
+
+  render(){
+
+    let lista=[];
+
+    iDatos.productos.forEach(
+
+      (valor, indice) => (  
+          /*console.log("vv");*/
+          lista.push(
+            <div className="card col-xl-3 col-sm-6 col-md-4 col-lg-3 p-2" key={indice}>
+              
+
+              <div className="card-header  ">
+                <h5 className="card-title">{valor.nombre}</h5>
+              </div>
+
+              <img className="card-img-top rounded" src={th}  alt={valor.imagen} />
+              
+              <div className="card-body">
+                  <p className="card-text">{valor.descripcion}</p>
+              </div>  
+              <div className="card-footer bg-transparent ">
+                  <p><a href="#" className="btn btn-secondary" 
+                    role="button">Agregar</a> 
+                  </p>
+              </div>  
+            </div>
+            )
+
+      )
+    )
+
+    return(
+      <div className="row">
+         {lista}
+      </div>
+    )
+  }
+}
+
+export default Pizzas
 ```
 
+Resultado usando cards de *bootstrap 4*:
+![pizzeria heder](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/renderingPizzasb4.png)
 
 
 
