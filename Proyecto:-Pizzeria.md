@@ -304,13 +304,13 @@ import React, { Component } from 'react';
 
 class Ensaladas extends Component{
 
-	render(){
-		return(
-			<div>
-				 Ensaladas
-			</div>
-		)
-	}
+  render(){
+    return(
+      <div>
+         Ensaladas
+      </div>
+    )
+  }
 }
 
 export default Ensaladas
@@ -335,7 +335,7 @@ import Bebidas from './Ensaladas'
 
 ```Javascript
 return(
-    	<div className="container">
+      <div className="container">
          <div className="row page-header">         
            ...
          </div> 
@@ -367,7 +367,7 @@ import th from './imgs/thumb.jpg'
 
 class Pizzas extends Component{
 
-	render(){
+  render(){
 
     let lista=[];
 
@@ -465,6 +465,51 @@ Resultado usando cards de *bootstrap 4*:
 ![pizzeria heder](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/renderingPizzasb4.png)
 
 
+
+## Renderinzando imágenes
+
+Usando *Img*  del siguiente [link](https://www.npmjs.com/package/react-image) 
+
+### Instalar react-image
+
+```shell
+ npm install react-image --save 
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@1.0.14 (node_modules/fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@1.0.14: wanted {"os":"darwin","arch":"any"} (current: {"os":"linux","arch":"x64"})
+
++ react-image@1.3.1
+added 120 packages and updated 1 package in 17.873s
+```
+
+
+### Cambiar el código en Pizzas.js
+
+Agregar la biblioteca en el archivo:
+```Javascript
+import Img from 'react-image'
+```
+
+
+Modificar la línea que renderiza la imagen:
+```Javascript
+<Img className="card-img-top rounded" src={valor.imagen}  alt={valor.imagen} />
+```
+
+Es importate la **I** (mayúscula ya que se usa la clase **Img**).
+
+
+Las rutas deben aparecer como:
+
+```Javascript
+productos:[
+          { id: 1,
+            categ: 1,
+            nombre: 'NUMERO UNO', 
+            descripcion: 'Sausage, Pepperoni ...', 
+            imagen: './src/imgs/numero-uno.jpg', 
+            precio: 180
+          }
+```
 
 
 
