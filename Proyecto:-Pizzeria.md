@@ -409,7 +409,7 @@ Note que hay que filtrar sólo los elementos que son de la categoria **Pizzas**.
 
 
 
-Si se desea usar **Card** de bootstrap 4, se puede usar el siguiente código para renderizar el contenido 
+Si se desea usar **Card** ([referencia](https://getbootstrap.com/docs/4.0/components/card/)) de bootstrap 4, se puede usar el siguiente código para renderizar el contenido 
 
 ```Javascript
 import React, { Component } from 'react';
