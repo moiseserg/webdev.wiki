@@ -295,6 +295,17 @@ Queda por poner títulos acordes al proyecto y puede usar awesome fonts, por eje
 
 
 
+Ahora, solo falta agregar el contenido del carrito para que aparezca en la ventana emergente. Esto se hace mostrando la tabla en el `modal-body` del código de la función `return`.
 
 
+
+* Puede modificar `modal-dialog` a `modal-dialog modal-lg` para hacer más ancho el dialogo.
+```html
+<div className="modal-dialog modal-lg" role="dialog">
+```
+
+
+Le corresponde hacer los cambios necesarios para obtener la información de de manera similar a la siguiente imagen.
+
+![CarroFormateado](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/CarroFormateado.png)
 
