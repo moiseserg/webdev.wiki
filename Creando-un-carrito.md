@@ -360,9 +360,15 @@ Le corresponde hacer los cambios necesarios para obtener la información de de m
 
 
 
+# Respondiendo a cambios en la capa de datos usando mobx
 
+Se agregará un elemento que sea encargado de renderizar una entrada tipo número (*input type='number'*) para cada producto, enseguida estos elementos reaccionarán al evento de cambios en su contenido, haciendo que el observador (el carrito de compras) renderice la tabla actualizada.
 
+![CarroFormateado](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/bservadorCantidad.png)
 
+Por ejemplo este podría ser un carrito con productos... 
+
+![CarroFormateado](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/bservadorCantidadCarro.png)
 
 
 
