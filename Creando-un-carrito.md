@@ -132,7 +132,51 @@ La función `render` es modificada para recorrer el arreglo de `productos` de ta
       )
 ```
 
+* Para esto necesariamente debe cambiar algunas cantidades en **Datos.js** para que tengan valores superiores a `0` (Esto es para probar, al final se dereberán regresar a 0).
+
+* Así mismo, debe modificarse el método `return` para mostrar los elementos.
+
+```Javascript
+return(
+      <div>
+
+        <table>
+         {lista}
+        </table>
+      </div>
+    )
+```
+
+Se debería apreciar una tabla como la siguiente para este componente:
+
 ![Carro02](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/Carro02.png)
 
+
+### Aplicando formato a la tabla
+
+Si se desea aplicar algunos estilos de *bootstrap 4* para la tabla, podría modificarse la clase en el método `return` 
+
+```Javascript
+return(
+      <div>
+        <table className="table table-hover table-striped">
+          <thead>
+            <tr className="bg-dark text-light">
+                <td>Cant</td><td>Descripción</td><td>Precio Unit</td><td>Total</td>
+            </tr>
+          </thead>
+          <tbody>
+            {lista}
+          </tbody>
+        </table>
+      </div>
+    )
+```
+
+Se obtiene una tabla como la que se muestra en la siguiente figura:
+
+![Carro03](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/Carro03.png)
+
+* Es importante usar las etiquetas `thead` y `tbody`  para indicar las partes de la tabla.
 
 
