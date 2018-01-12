@@ -103,5 +103,7 @@ para este ejemplo, se puso el botón al final del renderizado.
 
 Se prueba, y deberá mostrar algo como lo siguiente:
 
+![Carro01](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/Carro01.png)
+
 
 
