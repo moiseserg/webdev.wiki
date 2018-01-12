@@ -189,17 +189,22 @@ El código que aparece es el siguiente:
 
 ```html 
 <!-- Button trigger modal -->
-<button type="button" class="btn btn-primary" data-toggle="modal" data-target="#exampleModal">
+<button type="button" class="btn btn-primary" 
+        data-toggle="modal" data-target="#exampleModal">
   Launch demo modal
 </button>
 
 <!-- Modal -->
-<div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+<div class="modal fade" id="exampleModal" 
+      tabindex="-1" role="dialog" 
+      aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog" role="document">
     <div class="modal-content">
       <div class="modal-header">
-        <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+        <h5 class="modal-title" 
+            id="exampleModalLabel">Modal title</h5>
+        <button type="button" class="close" 
+                data-dismiss="modal" aria-label="Close">
           <span aria-hidden="true">&times;</span>
         </button>
       </div>
@@ -207,8 +212,54 @@ El código que aparece es el siguiente:
         ...
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
-        <button type="button" class="btn btn-primary">Save changes</button>
+        <button type="button" class="btn btn-secondary" 
+                data-dismiss="modal">Close</button>
+        <button type="button" 
+                class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+
+Todos los atributos **class** deben cambiarse a **className**
+
+como se muestra en la siguiente figura:
+
+![Carro-className](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/Carro-className.png)
+
+Quedando el siguiente contenido:
+
+```html
+<!-- Button trigger modal -->
+<button type="button" className="btn btn-primary" 
+        data-toggle="modal" data-target="#exampleModal">
+  Launch demo modal
+</button>
+
+<!-- Modal -->
+<div className="modal fade" id="exampleModal" 
+      tabindex="-1" role="dialog" 
+      aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div className="modal-dialog" role="document">
+    <div className="modal-content">
+      <div className="modal-header">
+        <h5 className="modal-title" 
+            id="exampleModalLabel">Modal title</h5>
+        <button type="button" className="close" 
+                data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div className="modal-body">
+        ...
+      </div>
+      <div className="modal-footer">
+        <button type="button" className="btn btn-secondary" 
+                data-dismiss="modal">Close</button>
+        <button type="button" 
+                className="btn btn-primary">Save changes</button>
       </div>
     </div>
   </div>
@@ -216,5 +267,25 @@ El código que aparece es el siguiente:
 
 ```
 
+Ahora, este texto puede agregarse a **Carro.js**. Sin embargo, si se prueba, aún no funciona, esto debido a que debe modificarse el archivo **index.html** para que cargue *jquery* y *popper*:
+
+
+
+
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>React App</title>
+    <link rel="stylesheet" href="./src/css/bootstrap.min.css">
+
+    <script src="./src/js/jquery-3.2.1.slim.min.js"></script>
+    <script src="./src/js/popper.min.js"></script>
+    <script src="./src/js/bootstrap.js"></script>
+
+ ...
+```
 
 
