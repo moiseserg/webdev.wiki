@@ -289,3 +289,12 @@ Ahora, este texto puede agregarse a **Carro.js**. Sin embargo, si se prueba, aú
 ```
 
 
+![Carro-className](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/CarroModal.png)
+
+Queda por poner títulos acordes al proyecto y puede usar awesome fonts, por ejemplo ... para poner el logo de un carrito, y además puede poner el botón en el o los lugares que considere adecuados para mostrar el carrito.
+
+
+
+
+
+
