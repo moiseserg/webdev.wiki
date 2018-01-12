@@ -298,6 +298,52 @@ Queda por poner títulos acordes al proyecto y puede usar awesome fonts, por eje
 Ahora, solo falta agregar el contenido del carrito para que aparezca en la ventana emergente. Esto se hace mostrando la tabla en el `modal-body` del código de la función `return`.
 
 
+```Javascript
+    return(
+      <div>
+          <button type="button" className="btn btn-primary" 
+                  data-toggle="modal" data-target="#exampleModal">
+            Carro
+          </button>
+
+        
+          <div className="modal fade" id="exampleModal" 
+                tabindex="-1" role="dialog" 
+                aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div className="modal-dialog modal-lg" role="dialog">
+              <div className="modal-content">
+                <div className="modal-header">
+                  <h5 className="modal-title" 
+                      id="exampleModalLabel">Compra actual</h5>
+                  <button type="button" className="close" 
+                          data-dismiss="modal" aria-label="Close">  
+                    <span aria-hidden="true">&times;</span>
+                  </button>
+                </div>
+                <div className="modal-body">
+                      <table className="table table-hover table-striped">
+                            <thead>
+                              <tr className="bg-dark text-light"><td>Cant</td><td>Descripción</td><td>Precio Unit</td><td>Total</td></tr>
+                            </thead>
+                            <tbody>
+                              {lista}
+
+                            </tbody>
+                      </table>
+                </div>
+                <div className="modal-footer">
+                  <button type="button" className="btn btn-secondary" 
+                          data-dismiss="modal">Cerrar</button>
+                  <button type="button" 
+                          className="btn btn-primary">Procesar orden</button>
+                </div>
+              </div>
+            </div>
+          </div>
+      </div>
+```
+
+
 
 * Puede modificar `modal-dialog` a `modal-dialog modal-lg` para hacer más ancho el dialogo.
 ```html
@@ -308,4 +354,16 @@ Ahora, solo falta agregar el contenido del carrito para que aparezca en la venta
 Le corresponde hacer los cambios necesarios para obtener la información de de manera similar a la siguiente imagen.
 
 ![CarroFormateado](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/CarroFormateado.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
