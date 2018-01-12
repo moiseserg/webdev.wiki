@@ -12,3 +12,9 @@ Proyecto: **Pizzeria**
 * [Encabezado](https://github.com/moiseserg/webdev/wiki/Proyecto:-Pizzeria)
 * [Clase para capa de datos](https://github.com/moiseserg/webdev/wiki/Proyecto:-Pizzeria#creaci%C3%B3n-de-una-clase-como-capa-de-datos)
 * [Renderizando elementos de la capa de datos](https://github.com/moiseserg/webdev/wiki/Proyecto:-Pizzeria#uso-de-la-clase-datos-para-renderizar-los-los-diferentes-tipos-de-productos)
+
+Creando un carrito de compras para la pizzeria:
+* [Creando un carrito](https://github.com/moiseserg/webdev/wiki/Creando-un-carrito)
+* [Respondiendo a cambios en el carrito](https://github.com/moiseserg/webdev/wiki/Creando-un-carrito#respondiendo-a-cambios-en-la-capa-de-datos-usando-mobx)
+
+
