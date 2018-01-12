@@ -101,9 +101,38 @@ para este ejemplo, se puso el botón al final del renderizado.
 
 
 
-Se prueba, y deberá mostrar algo como lo siguiente:
+Se prueba, y deberá mostrar algo como lo siguiente (Notar el texto **Carro** al final):
 
 ![Carro01](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/Carro01.png)
+
+
+## Usando una tabla para mostrar la información del carrito
+
+
+La función `render` es modificada para recorrer el arreglo de `productos` de tal forma que los elementos que tienen una cantidad superior a `0` deben ser renderizados:
+
+
+```Javascript
+
+ render(){
+    let lista=[];
+
+      iDatos.productos.forEach(
+        function(valor, indice){
+              if(valor.cantidad > 0)
+                lista.push(
+                    <tr key={valor.id}><td>{valor.cantidad}</td>
+                        <td>{valor.nombre}</td>
+                        <td>{valor.precio}</td>
+                        <td>{valor.cantidad * valor.precio}</td>
+                    </tr>
+                    
+                  )
+        }
+      )
+```
+
+![Carro02](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/Carro02.png)
 
 
 
