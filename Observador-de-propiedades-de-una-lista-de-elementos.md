@@ -162,7 +162,6 @@ El archivo debe ser invocado desde **Principal.js** , hay que modificar el archi
 
 ```Javascript
 import React, { Component } from 'react';
-import logo from './imgs/pizza.png';
 import iDatos from './Datos';
 import Elemento from './Elemento';
 
@@ -227,28 +226,142 @@ return(
 
 Esto permite que `Principal` envíe como parámetro el valor tomado desde iDatos, en este caso cantidad y precio. Estos valores son renderizados usando cada instancia de `Elemento`. 
 
+### Mostrando los valores recibidos como parámetros en el evento onChange del componente input
 
+
+Si actualizar se cambia para poder mostrar los valores en el evento `onChange`, de la siguiente manera:
 
 ```Javascript
+actualizar(evento){
+    console.log(evento.target.value);
+    console.log (this.props.precio);
+    console.log (this.props.cantidad);
+  }
+```
 
+Se observa el siguiente error:
+
+![observador02.png](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/observador02-Error.png)
+
+Esto se corrige anclando la función de la siguiente forma:
+
+```Javascript
+<input type="number" onChange={this.actualizar.bind(this) } min="0"/>
 ```
 
 
+Hasta este punto pueden observarse los valores recibidos como parámetros como consecuencia del evento `onChange`. Pero el valor de cantidad de cada producto aún no ha sido cambiado, para esto se agrega un método a **Datos.js**
+
+```Javascript
+	actualizaCantidad(indice, cantidad){
+		this.productos.forEach(
+			(value, index) => {
+				if(indice === index){
+					this.productos[ index ].cantidad = cantidad;
+					console.log("Nuevo valor en productos.cantidad= " + this.productos[index].cantidad);
+				}
+            }
+		)
+	}
+```
+
+Ahora se cambia en **Principal.js** el código que hace el render de `Elemento`:
+
 ```Javascript
 
+ <Elemento 
+
+  precio={valor.precio}
+  cantidad={valor.cantidad}
+
+  indiceElem={indice}
+
+  cambiarCantidad={ (indx, cant)=>{
+    iDatos.actualizaCantidad(indx, cant)
+  }}
+
+ />
 ```
 
 
-```Javascript
+y `actualizar` en **Elemento.js** puede cambiarse de la siguiente forma para monitorear el cambio en `cantidad` durante el evento.
 
+```Javascript
+  actualizar(evento){
+    console.log("Elemento.onChange");
+    console.log(evento.target.value);     
+    this.props.cambiarCantidad( this.props.indiceElem, evento.target.value);
+  }
+```
+
+En la siguiente imagen se aprecia la salida en consola, ésta indica que se están ejecutando tanto el evento `onChange` en **Elemento** como el método `actualizaCantidad` en **Datos.js**:
+
+![obs03](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/observador03CambiosCantidad.png)
+
+
+## Creación de un observador  de los cambios en `productos.cantidad`
+
+Se crea el elemento que actua como observador se llamará **Pedidos.js**
+
+```Javascript
+import React, { Component } from 'react';
+import iDatos from './Datos';
+import {observer} from 'mobx-react';
+
+class Pedidos extends Component{
+
+  render(){
+
+    let lista = [];
+
+    iDatos.productos.forEach(
+        function(val, indx){
+          if(val.cantidad>0){            
+            lista.push(
+              <tr key={indx} >
+                <td>{val.cantidad}</td>
+                <td>{val.nombre}</td>
+                <td>{val.precio*val.cantidad}</td>
+              </tr>
+            )
+          }
+        }
+
+    )
+
+    return(
+      <div>
+      Pedidos
+      <table className="table table-striped">
+        <tbody>
+          {lista}
+        </tbody>
+      </table>
+      </div>
+    )
+  }
+}
+
+
+export default observer(Pedidos);
 ```
 
 
-```Javascript
 
+El método `return` debe cambiarse en **Principal.js** (no olvidar el `import`)
+```Javascript
+return(
+        <div>
+          {lista}
+
+          <Pedidos />
+
+        </div>
+      )
 ```
 
+Se aprecia el comportamiento 
 
-```Javascript
+![obs04](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/observer04.png)
 
-```
+
