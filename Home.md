@@ -17,4 +17,6 @@ Creando un carrito de compras para la pizzeria:
 * [Creando un carrito](https://github.com/moiseserg/webdev/wiki/Creando-un-carrito)
 * [Respondiendo a cambios en el carrito](https://github.com/moiseserg/webdev/wiki/Creando-un-carrito#respondiendo-a-cambios-en-la-capa-de-datos-usando-mobx)
 
+Creando un observador para una lista de Productos en la Pizzeria.
+
 
