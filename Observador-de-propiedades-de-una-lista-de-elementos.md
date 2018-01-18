@@ -119,6 +119,14 @@ export default Principal;
 
 Hasta este punto deberá observar la lista de productos renderizados en la página Web.
 
+La imagen siguiente muestra la aplicación hasta este punto.
+
+![observadorLista01.png](https://github.com/moiseserg/webdev/blob/master/docs/images/pizzas/observadorLista01.png)
+
+* En la parte superior, se muestra la lista de elementos en **Datos.js** renderizados sobre la página, además del componente `Elemento` codificado en el archivo **Elemento.js**.
+* En la parte inferior se aprecian algunas llamadas en la consola después de hacer cambios en la entrada de tipo `number`.
+
+
 ### Agregando un elemento input para capturar las cantidades de cada producto solicitado.
 
 El siguiente código permite  mostrar un componente de un formulario que permite la captura de un número.
@@ -138,6 +146,7 @@ class Elemento extends Component{
     return(
         <div>
           <p>{this.props.precio}</p>
+          <p>{this.props.cantidad}</p>
           <input type="number" onChange={this.actualizar} />
         </div>
       )
@@ -192,14 +201,32 @@ export default Principal;
 ```
 
 
-```Javascript
+### Enviando parámetros al componente `Elemento`
 
+En el código de **Principal.js** en el método  `push` se enviaron datos de la siguiente forma:
+
+```Javascript
+	
+<Elemento 
+	  precio={valor.precio}
+	  cantidad={valor.cantidad}
+  />
 ```
 
+* Como se puede apreciar, para acceder a los valores recibidos como parámetros se usa `this.props.propiedad` desde **Elemento.js** como por ejemplo en `this.props.precio`. Esto se aprecia en el `return` de `Elemento`:
 
 ```Javascript
-
+return(
+        <div>
+          <p>{this.props.cantidad}</p>
+          <p>{this.props.precio}</p>
+          ...
+        </div>
+      )
 ```
+
+Esto permite que `Principal` envíe como parámetro el valor tomado desde iDatos, en este caso cantidad y precio. Estos valores son renderizados usando cada instancia de `Elemento`. 
+
 
 
 ```Javascript
