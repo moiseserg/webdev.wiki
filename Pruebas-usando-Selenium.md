@@ -1,4 +1,4 @@
-Ejemplo basado en: https://sg.com.mx/revista/43/pruebas-funcionales-y-regresion-selenium
+Revisar la siguiente liga: https://sg.com.mx/revista/43/pruebas-funcionales-y-regresion-selenium
 
 
 # Instalación del addon para mozilla firefox
