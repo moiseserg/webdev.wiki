@@ -17,3 +17,37 @@ Usar el siguiente link: https://addons.mozilla.org/en-US/firefox/addon/selenium-
 
 ![asd](https://github.com/moiseserg/webdev/blob/master/docs/images/pruebas/paso03.png)
 
+Esto es la URL del sitio donde se harán las pruebas
+
+# Grabar los 
+
+![asd](https://github.com/moiseserg/webdev/blob/master/docs/images/pruebas/paso04.png)
+
+# 
+
+![asd](https://github.com/moiseserg/webdev/blob/master/docs/images/pruebas/paso03.png)
+
+# 
+
+![asd](https://github.com/moiseserg/webdev/blob/master/docs/images/pruebas/paso03.png)
+
+# 
+
+![asd](https://github.com/moiseserg/webdev/blob/master/docs/images/pruebas/paso03.png)
+
+# 
+
+![asd](https://github.com/moiseserg/webdev/blob/master/docs/images/pruebas/paso03.png)
+
+# 
+
+![asd](https://github.com/moiseserg/webdev/blob/master/docs/images/pruebas/paso03.png)
+
+# 
+
+![asd](https://github.com/moiseserg/webdev/blob/master/docs/images/pruebas/paso03.png)
+
+# 
+
+![asd](https://github.com/moiseserg/webdev/blob/master/docs/images/pruebas/prueba10.png)
+
