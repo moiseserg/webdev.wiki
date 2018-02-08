@@ -20,3 +20,5 @@ Creando un carrito de compras para la pizzeria:
 Creando un observador para una lista de Productos en la Pizzeria.
 * [Observador de una lista de elementos](https://github.com/moiseserg/webdev/wiki/Observador-de-propiedades-de-una-lista-de-elementos)
 
+
+[Pruebas usando selenium](https://github.com/moiseserg/webdev/wiki/Pruebas-usando-Selenium) 
